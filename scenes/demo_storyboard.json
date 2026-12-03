@@ -1,0 +1,213 @@
+{
+  "title": "El Último Forajido — Prototipo Zelva 2.5D",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "narration_es": "Seis hombres cabalgan al anochecer. Uno solo quedó con vida. Años después, el chico entra al salón. Cinco disparos. Nadie vuelve a reír.",
+  "shots": [
+    {
+      "id": "shot_01_dusk_hook",
+      "name": "1. Gancho — Atardecer en el rancho",
+      "start": 0.0,
+      "end": 2.7,
+      "background": "desert_dusk",
+      "easing": "cinematicEase",
+      "camera": {
+        "zoomFrom": 1.02,
+        "zoomTo": 1.15,
+        "panXFrom": -28,
+        "panXTo": 22
+      },
+      "volumetricLight": {
+        "x": 540,
+        "y": 900,
+        "spread": 780,
+        "length": 980,
+        "color": "255, 148, 86",
+        "opacity": 0.18
+      },
+      "actors": [
+        {
+          "type": "cutout",
+          "asset": "villain_outlaw",
+          "x": 560,
+          "y": 1960,
+          "scale": 1.24,
+          "enterFrom": "bottom",
+          "enterDur": 0.48,
+          "enterEasing": "snappyOvershoot"
+        }
+      ]
+    },
+    {
+      "id": "shot_02_hero_stare",
+      "name": "2. Mirada fría — Pistolero entra",
+      "start": 2.7,
+      "end": 4.9,
+      "background": "saloon_night",
+      "bgBlur": 3,
+      "easing": "cinematicEase",
+      "camera": {
+        "zoomFrom": 1.0,
+        "zoomTo": 1.14,
+        "panXFrom": 18,
+        "panXTo": -12
+      },
+      "volumetricLight": {
+        "x": 540,
+        "y": 460,
+        "spread": 680,
+        "length": 1150,
+        "color": "255, 168, 76",
+        "opacity": 0.25
+      },
+      "actors": [
+        {
+          "type": "hero_rig",
+          "x": 540,
+          "y": 1880,
+          "scale": 1.52,
+          "expression": "cold_stare",
+          "aiming": false,
+          "blinkEvery": 2.4,
+          "enterFrom": "left",
+          "enterDur": 0.42,
+          "enterEasing": "snappyOvershoot"
+        }
+      ]
+    },
+    {
+      "id": "shot_03_villain_laughs",
+      "name": "3. Tensión — El jefe se burla",
+      "start": 4.9,
+      "end": 8.0,
+      "background": "saloon_night",
+      "bgBlur": 4,
+      "easing": "dramaticIn",
+      "camera": {
+        "zoomFrom": 1.06,
+        "zoomTo": 1.24,
+        "panYFrom": 20,
+        "panYTo": -35
+      },
+      "volumetricLight": {
+        "x": 540,
+        "y": 420,
+        "spread": 720,
+        "length": 1200,
+        "color": "255, 152, 66",
+        "opacity": 0.28
+      },
+      "actors": [
+        {
+          "type": "cutout",
+          "asset": "villain_outlaw",
+          "x": 540,
+          "y": 1990,
+          "scale": 1.38,
+          "flipX": true,
+          "breatheAmp": 0.022,
+          "enterFrom": "right",
+          "enterDur": 0.36,
+          "enterEasing": "anticipation"
+        }
+      ],
+      "transitionOut": "flash"
+    },
+    {
+      "id": "shot_04_gunshot_payoff",
+      "name": "4. Clímax — Disparo POV + Humo",
+      "start": 8.0,
+      "end": 12.0,
+      "background": "saloon_night",
+      "bgBlur": 5,
+      "easing": "impactOut",
+      "camera": {
+        "zoomFrom": 1.18,
+        "zoomTo": 1.04,
+        "panYFrom": -18,
+        "panYTo": 12
+      },
+      "volumetricLight": {
+        "x": 540,
+        "y": 440,
+        "spread": 680,
+        "length": 1100,
+        "color": "255, 168, 76",
+        "opacity": 0.24
+      },
+      "gunshotAt": 0.25,
+      "gunshotOrigin": {
+        "x": 612,
+        "y": 1350
+      },
+      "shakeIntensity": 30,
+      "actors": [
+        {
+          "type": "hero_rig",
+          "x": 540,
+          "y": 1840,
+          "scale": 1.62,
+          "expression": "furious",
+          "aiming": true,
+          "reactToShot": true,
+          "enterFrom": "bottom",
+          "enterDur": 0.28,
+          "enterEasing": "snappyOvershoot"
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 1.264,
+      "text": "Seis hombres cabalgan"
+    },
+    {
+      "start": 1.276,
+      "end": 2.181,
+      "text": "al anochecer"
+    },
+    {
+      "start": 2.849,
+      "end": 3.654,
+      "text": "Uno solo quedó"
+    },
+    {
+      "start": 3.666,
+      "end": 4.343,
+      "text": "con vida"
+    },
+    {
+      "start": 5.012,
+      "end": 6.025,
+      "text": "Años después"
+    },
+    {
+      "start": 6.106,
+      "end": 6.827,
+      "text": "el chico entra"
+    },
+    {
+      "start": 6.839,
+      "end": 7.54,
+      "text": "al salón"
+    },
+    {
+      "start": 8.209,
+      "end": 9.439,
+      "text": "Cinco disparos"
+    },
+    {
+      "start": 10.108,
+      "end": 10.829,
+      "text": "Nadie vuelve a"
+    },
+    {
+      "start": 10.841,
+      "end": 11.446,
+      "text": "reír"
+    }
+  ]
+}

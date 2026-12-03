@@ -1,0 +1,269 @@
+{
+  "voice": "es-MX-JorgeNeural",
+  "text": "Seis hombres le arrebataron todo al anochecer. Cinco ya estaban bajo tierra. Solo quedaba uno. Años después, el chico cruza las puertas del salón. El asesino sonríe, demasiado tarde. Cinco disparos. Y el chico sigue en pie.",
+  "duration": 18.429,
+  "words": [
+    {
+      "word": "Seis",
+      "start": 0.098,
+      "end": 0.483
+    },
+    {
+      "word": "hombres",
+      "start": 0.495,
+      "end": 0.843
+    },
+    {
+      "word": "le",
+      "start": 0.855,
+      "end": 0.927
+    },
+    {
+      "word": "arrebataron",
+      "start": 0.939,
+      "end": 1.552
+    },
+    {
+      "word": "todo",
+      "start": 1.564,
+      "end": 1.841
+    },
+    {
+      "word": "al",
+      "start": 1.853,
+      "end": 1.949
+    },
+    {
+      "word": "anochecer",
+      "start": 1.961,
+      "end": 2.574
+    },
+    {
+      "word": "Cinco",
+      "start": 3.401,
+      "end": 3.822
+    },
+    {
+      "word": "ya",
+      "start": 3.834,
+      "end": 3.99
+    },
+    {
+      "word": "estaban",
+      "start": 4.002,
+      "end": 4.399
+    },
+    {
+      "word": "bajo",
+      "start": 4.411,
+      "end": 4.663
+    },
+    {
+      "word": "tierra",
+      "start": 4.676,
+      "end": 5.096
+    },
+    {
+      "word": "Solo",
+      "start": 5.926,
+      "end": 6.286
+    },
+    {
+      "word": "quedaba",
+      "start": 6.298,
+      "end": 6.671
+    },
+    {
+      "word": "uno",
+      "start": 6.683,
+      "end": 7.019
+    },
+    {
+      "word": "Años",
+      "start": 7.849,
+      "end": 8.197
+    },
+    {
+      "word": "después",
+      "start": 8.209,
+      "end": 8.69
+    },
+    {
+      "word": "el",
+      "start": 8.942,
+      "end": 9.099
+    },
+    {
+      "word": "chico",
+      "start": 9.111,
+      "end": 9.435
+    },
+    {
+      "word": "cruza",
+      "start": 9.447,
+      "end": 9.76
+    },
+    {
+      "word": "las",
+      "start": 9.772,
+      "end": 9.964
+    },
+    {
+      "word": "puertas",
+      "start": 9.976,
+      "end": 10.361
+    },
+    {
+      "word": "del",
+      "start": 10.373,
+      "end": 10.493
+    },
+    {
+      "word": "salón",
+      "start": 10.505,
+      "end": 10.949
+    },
+    {
+      "word": "El",
+      "start": 11.779,
+      "end": 11.959
+    },
+    {
+      "word": "asesino",
+      "start": 11.971,
+      "end": 12.428
+    },
+    {
+      "word": "sonríe",
+      "start": 12.44,
+      "end": 12.957
+    },
+    {
+      "word": "demasiado",
+      "start": 13.221,
+      "end": 13.738
+    },
+    {
+      "word": "tarde",
+      "start": 13.75,
+      "end": 14.159
+    },
+    {
+      "word": "Cinco",
+      "start": 14.988,
+      "end": 15.409
+    },
+    {
+      "word": "disparos",
+      "start": 15.421,
+      "end": 16.058
+    },
+    {
+      "word": "Y",
+      "start": 16.887,
+      "end": 17.055
+    },
+    {
+      "word": "el",
+      "start": 17.067,
+      "end": 17.187
+    },
+    {
+      "word": "chico",
+      "start": 17.2,
+      "end": 17.512
+    },
+    {
+      "word": "sigue",
+      "start": 17.524,
+      "end": 17.837
+    },
+    {
+      "word": "en",
+      "start": 17.849,
+      "end": 17.969
+    },
+    {
+      "word": "pie",
+      "start": 17.981,
+      "end": 18.269
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 0.927,
+      "text": "Seis hombres le"
+    },
+    {
+      "start": 0.939,
+      "end": 1.949,
+      "text": "arrebataron todo al"
+    },
+    {
+      "start": 1.961,
+      "end": 2.734,
+      "text": "anochecer"
+    },
+    {
+      "start": 3.401,
+      "end": 4.399,
+      "text": "Cinco ya estaban"
+    },
+    {
+      "start": 4.411,
+      "end": 5.256,
+      "text": "bajo tierra"
+    },
+    {
+      "start": 5.926,
+      "end": 7.179,
+      "text": "Solo quedaba uno"
+    },
+    {
+      "start": 7.849,
+      "end": 8.85,
+      "text": "Años después"
+    },
+    {
+      "start": 8.942,
+      "end": 9.76,
+      "text": "el chico cruza"
+    },
+    {
+      "start": 9.772,
+      "end": 10.493,
+      "text": "las puertas del"
+    },
+    {
+      "start": 10.505,
+      "end": 11.109,
+      "text": "salón"
+    },
+    {
+      "start": 11.779,
+      "end": 13.117,
+      "text": "El asesino sonríe"
+    },
+    {
+      "start": 13.221,
+      "end": 14.319,
+      "text": "demasiado tarde"
+    },
+    {
+      "start": 14.988,
+      "end": 16.218,
+      "text": "Cinco disparos"
+    },
+    {
+      "start": 16.887,
+      "end": 17.512,
+      "text": "Y el chico"
+    },
+    {
+      "start": 17.524,
+      "end": 18.429,
+      "text": "sigue en pie"
+    }
+  ]
+}

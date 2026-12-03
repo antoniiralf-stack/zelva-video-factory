@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Zelva 2.5D Render Stage V2</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+    canvas { display: block; width: 1080px; height: 1920px; }
+  </style>
+</head>
+<body>
+  <canvas id="stage" width="1080" height="1920"></canvas>
+  <script type="module">
+    import { ZelvaPlayer } from "./engine/player.js";
+
+    const params = new URLSearchParams(location.search);
+    const storyboardUrl = params.get("storyboard") || "./scenes/demo_storyboard_v2.json";
+
+    function loadImage(src) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.onload = () => resolve(img);
+        img.onerror = () => reject(new Error("Failed to load " + src));
+        img.src = src;
+      });
+    }
+
+    async function boot() {
+      const storyboard = await (await fetch(storyboardUrl)).json();
+
+      const assetMap = {
+        saloon_night: "./assets/backgrounds/saloon_night.jpg",
+        desert_dusk: "./assets/backgrounds/desert_dusk.jpg",
+        pov_climax: "./assets/scenes/pov_climax.jpg",
+        villain_outlaw: "./assets/characters/villain_outlaw.png",
+        hero_idle: "./assets/characters/hero_idle.png",
+        hero_talk: "./assets/characters/hero_talk.png",
+        hero_draw: "./assets/characters/hero_draw.png",
+        hero_recoil: "./assets/characters/hero_recoil.png",
+        ...(storyboard.assets || {}),
+      };
+
+      const loaded = {};
+      await Promise.all(
+        Object.entries(assetMap).map(async ([k, url]) => {
+          try {
+            loaded[k] = await loadImage(url);
+          } catch (err) {
+            console.warn(err.message);
+          }
+        })
+      );
+
+      const canvas = document.getElementById("stage");
+      const player = new ZelvaPlayer(canvas, storyboard, loaded);
+      player.renderAt(0);
+
+      window.__ZELVA__ = {
+        duration: player.duration,
+        fps: storyboard.fps || 30,
+        renderAt: (t) => player.renderAt(t),
+      };
+      window.__ZELVA_READY__ = true;
+    }
+
+    boot();
+  </script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+{
+  "name": "Zelva 2.5D Retro Comic Style Bible",
+  "reference_channel": "@ZelvaStudio",
+  "reference_video": "https://www.youtube.com/shorts/TeyquR714aM",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "character_animation_fps": 12,
+    "aspect_ratio": "9:16"
+  },
+  "palette": {
+    "ink_outline": "#0E0E12",
+    "skin_base": "#E97A92",
+    "skin_highlight": "#F4A3B3",
+    "skin_blush": "#D94E6A",
+    "skin_shadow": "#9B3B54",
+    "hair_blonde": "#E7C547",
+    "denim_blue": "#3F78B8",
+    "leather_brown": "#8C5832",
+    "warm_light": "#FF9F43",
+    "warm_glow": "#F6C26B",
+    "night_indigo": "#182138",
+    "night_mid": "#28375E",
+    "sunset_peach": "#F2998D",
+    "sunset_lavender": "#6A73B8",
+    "subtitle_yellow": "#F6C927",
+    "subtitle_stroke": "#0A0A0D"
+  },
+  "art_direction": {
+    "outline_outer_px": 3,
+    "outline_detail_px": 1.25,
+    "shading": "flat 2-tone cel shading with crisp warm or cool rim highlight",
+    "character_proportions": {
+      "protagonist": "lean angular silhouette, expressive eyes, messy blonde hair",
+      "villains": "exaggerated geometric silhouettes (huge square shoulders, small head, heavy jaw or barrel torso)"
+    },
+    "backgrounds": "painterly gouache 2.5D depth with strong warm-vs-cool contrast and volumetric light shafts",
+    "post_processing": {
+      "film_grain_opacity": 0.045,
+      "vignette_strength": 0.38,
+      "bloom_on_lights": true,
+      "dust_motes": true
+    }
+  },
+  "subtitles": {
+    "font_family": "'Barlow Condensed', 'Impact', 'Arial Narrow', sans-serif",
+    "font_weight": 900,
+    "font_size_px": 66,
+    "color": "#F6C927",
+    "stroke_color": "#0A0A0D",
+    "stroke_width_px": 8,
+    "y_percent": 0.74,
+    "words_per_chunk": [2, 4],
+    "pop_easing": "snappyOvershoot"
+  },
+  "cinematography": {
+    "average_shot_duration_seconds": 2.2,
+    "cut_interval_seconds": [0.7, 3.2],
+    "rules": [
+      "Open 0:00-0:03 with Z-axis motion straight toward or through the camera lens (never a calm wide shot).",
+      "Never chain two flat medium shots in a row: constantly alternate Extreme Wide <-> Extreme Close-Up (90% frame).",
+      "Use foreground depth occlusion (blurred gun barrel, holster hand, doorway silhouette, prison bars) inches from the lens.",
+      "Break horizontal fatigue every 15-20s with a 90-degree overhead bird's-eye crane shot or extreme low-angle.",
+      "Replace crossfades with Graphic Match-Cuts / Object-Fill Whip-Zooms (e.g. zooming into checkered suit or WANTED poster)."
+    ],
+    "camera_presets": {
+      "Z_AXIS_CHARGE": "Low-angle backward tracking dolly as subject charges straight toward the lens into foreground silhouette.",
+      "PORTAL_DOLLY_THROUGH": "Over-the-shoulder dolly behind dark silhouette pushing through glowing doorway into 1-point perspective room.",
+      "RACK_FOCUS_BARREL": "Slow dolly-in past soft-focused foreground prop/gun barrel while character eyes remain razor-sharp.",
+      "SCALE_SHOCK_ECU": "Hard cut from wide shot to 90%-frame extreme close-up with sharp micro-zoom punch on reaction beat.",
+      "OVERHEAD_CRANE_90": "Pure 90-degree bird's-eye top-down crane descending straight over scene with long shadows.",
+      "LEONE_HOLSTER_DEPTH": "Foreground extreme close-up of hand/holster on left edge with tiny blurred rivals deep in background.",
+      "POV_GUNSHOT_SMOKE": "Over-the-shoulder gun barrel firing into room with orange flash, violent recoil shake, and billowing cel smoke.",
+      "SMOKE_REVEAL_REVERSE": "180-degree reverse medium push-in on calm hero emerging as drifting gunsmoke parts.",
+      "ORBIT_3D_HERO": "Smooth 35-degree low-angle orbital tracking shot curving around character with foreground parallax.",
+      "OBJECT_FILL_MATCH_ZOOM": "Rapid accelerating whip-zoom diving into a textured object/poster/doorway until it fills 100% of frame."
+    },
+    "default_parallax_depths": {
+      "background": 0.25,
+      "midground": 0.65,
+      "character": 1.0,
+      "foreground": 2.3
+    }
+  },
+  "image_prompt_templates": {
+    "character_chroma": "2D retro comic cartoon character illustration isolated on a completely flat solid bright neon green chroma-key background (#00FF00), zero cast shadow on the background. {SUBJECT_DESCRIPTION}. Signature visual style: bold black hand-inked comic outlines with fine interior hatching and wrinkle ink details, rosy-pink salmon skin tone (#E97A92) with flushed cheeks and deep plum shadows (#9B3B54), flat 2-tone cel shading with dramatic warm orange rim highlight. Retro European indie comic / Adult Swim animation aesthetic. Clean silhouette, NO text, completely solid uniform #00FF00 green background.",
+    "background_9_16": "Retro 2D animated film background art, 9:16 vertical composition. {SCENE_DESCRIPTION}. Dramatic warm-vs-cool lighting (golden-orange volumetric light rays #FF9F43 against deep indigo shadows #182138 or peach-coral dusk sky #F2998D). Painterly gouache and cel-animation background style inspired by European Franco-Belgian comics and Adult Swim animation. Rich cinematic depth, subtle film grain, NO characters, NO people, NO text."
+  },
+  "viral_script_formula": [
+    { "step": 1, "name": "Hook", "duration_pct": 12, "rule": "Open straight in the brutal/paradoxical incident within 2 seconds." },
+    { "step": 2, "name": "Setup & Transformation", "duration_pct": 23, "rule": "Reveal the motive and show obsessive progression/training." },
+    { "step": 3, "name": "Escalation with Counter", "duration_pct": 48, "rule": "Sequential encounters with explicit progress count (e.g., 'Five down, one left')." },
+    { "step": 4, "name": "Ironic Twist Payoff", "duration_pct": 17, "rule": "Flip the entire story into an unforgettable real-world irony that resolves the title." }
+  ]
+}

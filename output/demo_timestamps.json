@@ -1,0 +1,174 @@
+{
+  "voice": "es-MX-JorgeNeural",
+  "text": "Seis hombres cabalgan al anochecer. Uno solo quedó con vida. Años después, el chico entra al salón. Cinco disparos. Nadie vuelve a reír.",
+  "duration": 11.446,
+  "words": [
+    {
+      "word": "Seis",
+      "start": 0.098,
+      "end": 0.483
+    },
+    {
+      "word": "hombres",
+      "start": 0.495,
+      "end": 0.795
+    },
+    {
+      "word": "cabalgan",
+      "start": 0.807,
+      "end": 1.264
+    },
+    {
+      "word": "al",
+      "start": 1.276,
+      "end": 1.396
+    },
+    {
+      "word": "anochecer",
+      "start": 1.408,
+      "end": 2.021
+    },
+    {
+      "word": "Uno",
+      "start": 2.849,
+      "end": 3.089
+    },
+    {
+      "word": "solo",
+      "start": 3.101,
+      "end": 3.377
+    },
+    {
+      "word": "quedó",
+      "start": 3.389,
+      "end": 3.654
+    },
+    {
+      "word": "con",
+      "start": 3.666,
+      "end": 3.822
+    },
+    {
+      "word": "vida",
+      "start": 3.834,
+      "end": 4.183
+    },
+    {
+      "word": "Años",
+      "start": 5.012,
+      "end": 5.361
+    },
+    {
+      "word": "después",
+      "start": 5.373,
+      "end": 5.865
+    },
+    {
+      "word": "el",
+      "start": 6.106,
+      "end": 6.274
+    },
+    {
+      "word": "chico",
+      "start": 6.286,
+      "end": 6.599
+    },
+    {
+      "word": "entra",
+      "start": 6.611,
+      "end": 6.827
+    },
+    {
+      "word": "al",
+      "start": 6.839,
+      "end": 6.923
+    },
+    {
+      "word": "salón",
+      "start": 6.935,
+      "end": 7.38
+    },
+    {
+      "word": "Cinco",
+      "start": 8.209,
+      "end": 8.63
+    },
+    {
+      "word": "disparos",
+      "start": 8.642,
+      "end": 9.279
+    },
+    {
+      "word": "Nadie",
+      "start": 10.108,
+      "end": 10.481
+    },
+    {
+      "word": "vuelve",
+      "start": 10.493,
+      "end": 10.781
+    },
+    {
+      "word": "a",
+      "start": 10.793,
+      "end": 10.829
+    },
+    {
+      "word": "reír",
+      "start": 10.841,
+      "end": 11.286
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.098,
+      "end": 1.264,
+      "text": "Seis hombres cabalgan"
+    },
+    {
+      "start": 1.276,
+      "end": 2.181,
+      "text": "al anochecer"
+    },
+    {
+      "start": 2.849,
+      "end": 3.654,
+      "text": "Uno solo quedó"
+    },
+    {
+      "start": 3.666,
+      "end": 4.343,
+      "text": "con vida"
+    },
+    {
+      "start": 5.012,
+      "end": 6.025,
+      "text": "Años después"
+    },
+    {
+      "start": 6.106,
+      "end": 6.827,
+      "text": "el chico entra"
+    },
+    {
+      "start": 6.839,
+      "end": 7.54,
+      "text": "al salón"
+    },
+    {
+      "start": 8.209,
+      "end": 9.439,
+      "text": "Cinco disparos"
+    },
+    {
+      "start": 10.108,
+      "end": 10.829,
+      "text": "Nadie vuelve a"
+    },
+    {
+      "start": 10.841,
+      "end": 11.446,
+      "text": "reír"
+    }
+  ]
+}

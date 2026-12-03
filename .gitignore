@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.part
+*.ytdl
+assets/clips/*.mp4
+output/demo_short.mp4
+output/demo_short_v2.mp4
+output/test_flow_assembled_preview.mp4
+output/studio_standalone*.html
+output/i2v_pack/

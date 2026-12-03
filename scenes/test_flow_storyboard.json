@@ -1,0 +1,189 @@
+{
+  "title": "Prueba Completa — El Último Salón (6 Planos Zelva + Gemini/Veo I2V)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "narration_es": "Seis hombres le arrebataron todo al anochecer. Cinco ya estaban bajo tierra. Solo quedaba uno. Años después, el chico cruza las puertas del salón. El asesino sonríe, demasiado tarde. Cinco disparos. Y el chico sigue en pie.",
+  "shots": [
+    {
+      "id": "shot_01_dusk_hook",
+      "name": "1. Gancho Eje Z — Al anochecer",
+      "camera_preset": "Z_AXIS_CHARGE",
+      "start": 0.0,
+      "end": 3.2,
+      "background": "desert_dusk",
+      "foreground": "porch_frame",
+      "easing": "cinematicEase",
+      "camera": { "zoomFrom": 1.02, "zoomTo": 1.18, "panXFrom": -36, "panXTo": 32, "tiltFrom": -0.014, "tiltTo": 0.01 },
+      "volumetricLight": { "x": 540, "y": 900, "spread": 780, "length": 980, "color": "255, 148, 86", "opacity": 0.2 },
+      "transitionOut": "whipZoom",
+      "i2v_prompt": "Retro 2D cel-shaded comic animation (animated on twos 12fps, bold black ink outlines, rosy-pink skin, flat 2-tone shading, ZelvaStudio style). Low-angle backward tracking dolly retreating as the hulking outlaw boss steps forward on the dark wooden ranch porch at sunset dusk. Warm orange horizon dust blows past the lens, his heavy black trenchcoat billows in the wind, eyes narrowing with a cold cruel smirk. Keep exact character design and colors from the start image. No 3D glossy morphing, no text.",
+      "actors": [
+        {
+          "type": "cutout",
+          "asset": "villain_outlaw",
+          "x": 580,
+          "y": 1970,
+          "scale": 1.26,
+          "enterFrom": "bottom",
+          "enterDur": 0.36,
+          "enterEasing": "snappyOvershoot"
+        }
+      ]
+    },
+    {
+      "id": "shot_02_five_down",
+      "name": "2. Mirada Helada — Cinco bajo tierra",
+      "camera_preset": "ORBIT_3D_HERO",
+      "start": 3.2,
+      "end": 5.75,
+      "background": "desert_dusk",
+      "bgBlur": 3,
+      "easing": "cinematicEase",
+      "camera": { "zoomFrom": 1.04, "zoomTo": 1.19, "panXFrom": 24, "panXTo": -18 },
+      "volumetricLight": { "x": 540, "y": 860, "spread": 740, "length": 900, "color": "255, 152, 92", "opacity": 0.18 },
+      "i2v_prompt": "Retro 2D cel-shaded comic animation (animated on twos 12fps, bold black ink outlines, ZelvaStudio aesthetic). Smooth 30-degree low-angle orbital push-in curving around the lean blonde young cowboy gunslinger standing motionless in the dusk prairie. His golden hair and black bandana flutter gently in the desert wind, icy blue eyes staring dead ahead without blinking. Warm sunset rim light glows along his hat brim. No 3D glossy look, no text.",
+      "actors": [
+        {
+          "type": "cutout",
+          "asset": "hero_idle",
+          "x": 540,
+          "y": 1945,
+          "scale": 2.55,
+          "enterFrom": "left",
+          "enterDur": 0.34,
+          "enterEasing": "snappyOvershoot"
+        }
+      ]
+    },
+    {
+      "id": "shot_03_one_left_ecu",
+      "name": "3. Choque de Escala (ECU) — Solo quedaba uno",
+      "camera_preset": "SCALE_SHOCK_ECU",
+      "start": 5.75,
+      "end": 7.65,
+      "background": "saloon_night",
+      "bgBlur": 6,
+      "easing": "dramaticIn",
+      "camera": { "zoomFrom": 1.08, "zoomTo": 1.24, "panYFrom": 25, "panYTo": -20 },
+      "volumetricLight": { "x": 540, "y": 420, "spread": 720, "length": 1100, "color": "255, 158, 68", "opacity": 0.25 },
+      "transitionOut": "whipZoom",
+      "i2v_prompt": "Retro 2D cel-shaded comic animation (animated on twos 12fps, bold black ink outlines, ZelvaStudio style). Oppressive extreme close-up filling 90% of the vertical frame on the scarred hulking outlaw boss inside a dark candlelit saloon. Sharp micro-zoom punch-in onto his rosy-pink scarred face as his smug grin widens slightly and golden chandelier light flickers across his brow. No 3D glossy morphing, no text.",
+      "actors": [
+        {
+          "type": "cutout",
+          "asset": "villain_outlaw",
+          "x": 520,
+          "y": 2480,
+          "scale": 1.88,
+          "flipX": true
+        }
+      ]
+    },
+    {
+      "id": "shot_04_saloon_portal",
+      "name": "4. Entrada 3D — Cruza las puertas del salón",
+      "camera_preset": "PORTAL_DOLLY_THROUGH",
+      "start": 7.65,
+      "end": 11.55,
+      "background": "saloon_night",
+      "bgBlur": 2,
+      "foreground": "saloon_doors",
+      "easing": "snappyOvershoot",
+      "camera": { "zoomFrom": 1.0, "zoomTo": 1.18, "panXFrom": 16, "panXTo": -14, "tiltFrom": 0.01, "tiltTo": -0.008 },
+      "volumetricLight": { "x": 540, "y": 460, "spread": 720, "length": 1150, "color": "255, 168, 76", "opacity": 0.28 },
+      "i2v_prompt": "Retro 2D cel-shaded comic animation (animated on twos 12fps, bold black ink outlines, ZelvaStudio style). Dynamic dolly-in moving forward through swinging wooden saloon doors into a symmetrical one-point perspective dark indigo saloon illuminated by a glowing golden chandelier. The lean blonde cowboy steps boldly into the warm light cone, turning his head sharply with a fierce determined stare as dust motes swirl around him. No 3D glossy morphing, no text.",
+      "actors": [
+        {
+          "type": "cutout",
+          "asset": "hero_idle",
+          "poses": [
+            { "at": 0.0, "asset": "hero_idle" },
+            { "at": 1.7, "asset": "hero_talk", "popBoost": 0.09, "kickTilt": 0.02 }
+          ],
+          "x": 540,
+          "y": 1940,
+          "scale": 2.48,
+          "enterFrom": "bottom",
+          "enterDur": 0.35,
+          "enterEasing": "snappyOvershoot"
+        }
+      ]
+    },
+    {
+      "id": "shot_05_smile_too_late",
+      "name": "5. Tensión Western — Desenfunde en primer plano",
+      "camera_preset": "LEONE_HOLSTER_DEPTH",
+      "start": 11.55,
+      "end": 14.75,
+      "background": "saloon_night",
+      "bgBlur": 4,
+      "foreground": "saloon_frame",
+      "easing": "dramaticIn",
+      "speedLines": 0.2,
+      "camera": { "zoomFrom": 1.04, "zoomTo": 1.24, "panXFrom": -22, "panXTo": 18, "panYFrom": 16, "panYTo": -24 },
+      "volumetricLight": { "x": 540, "y": 430, "spread": 720, "length": 1150, "color": "255, 152, 66", "opacity": 0.26 },
+      "transitionOut": "whipZoom",
+      "i2v_prompt": "Retro 2D cel-shaded comic animation (animated on twos 12fps, bold black ink outlines, ZelvaStudio style). Sergio Leone spaghetti-western depth shot inside the candlelit saloon: in razor-sharp foreground on the right, the furious blonde cowboy snarls and whips his steel revolver upward with both hands, while the hulking outlaw boss stands softly blurred in the dark background behind him, his smile freezing into shock. Rapid tense push-in. No 3D glossy look, no text.",
+      "actors": [
+        {
+          "type": "cutout",
+          "asset": "villain_outlaw",
+          "x": 270,
+          "y": 1980,
+          "scale": 1.06,
+          "flipX": true,
+          "tintShadow": 0.35,
+          "blurPx": 4
+        },
+        {
+          "type": "cutout",
+          "asset": "hero_draw",
+          "poses": [
+            { "at": 0.0, "asset": "hero_talk" },
+            { "at": 1.35, "asset": "hero_draw", "popBoost": 0.12, "kickTilt": -0.03 }
+          ],
+          "x": 640,
+          "y": 1945,
+          "scale": 2.65,
+          "enterFrom": "right",
+          "enterDur": 0.32,
+          "enterEasing": "anticipation"
+        }
+      ]
+    },
+    {
+      "id": "shot_06_five_shots_climax",
+      "name": "6. Clímax POV — Cinco disparos + Humo",
+      "camera_preset": "POV_GUNSHOT_SMOKE",
+      "start": 14.75,
+      "end": 18.8,
+      "background": "pov_climax",
+      "fullScene": true,
+      "easing": "impactOut",
+      "camera": { "zoomFrom": 1.22, "zoomTo": 1.03, "panYFrom": -24, "panYTo": 16, "tiltFrom": -0.02, "tiltTo": 0.012 },
+      "gunshotAt": 0.3,
+      "gunshotOrigin": { "x": 524, "y": 1210 },
+      "shakeIntensity": 38,
+      "i2v_prompt": "Retro 2D cel-shaded comic animation (animated on twos 12fps, bold black ink outlines, ZelvaStudio style). Extreme dramatic POV close-up looking straight down the soft-focused steel revolver barrel aimed directly at the lens inside the candlelit saloon. The furious blonde cowboy fires rapid shots: explosive orange muzzle flash illuminates his hat and face, violent recoil shakes his hands and shoulders, and thick stylized cel-shaded white gunsmoke curls upward across the frame as he remains standing cold and unshaken. No 3D glossy morphing, no text.",
+      "actors": []
+    }
+  ],
+  "subtitles": [
+    { "start": 0.098, "end": 0.927, "text": "Seis hombres le" },
+    { "start": 0.939, "end": 1.949, "text": "arrebataron todo al" },
+    { "start": 1.961, "end": 2.734, "text": "anochecer" },
+    { "start": 3.401, "end": 4.399, "text": "Cinco ya estaban" },
+    { "start": 4.411, "end": 5.256, "text": "bajo tierra" },
+    { "start": 5.926, "end": 7.179, "text": "Solo quedaba uno" },
+    { "start": 7.849, "end": 8.85, "text": "Años después" },
+    { "start": 8.942, "end": 9.76, "text": "el chico cruza" },
+    { "start": 9.772, "end": 10.493, "text": "las puertas del" },
+    { "start": 10.505, "end": 11.109, "text": "salón" },
+    { "start": 11.779, "end": 13.117, "text": "El asesino sonríe" },
+    { "start": 13.221, "end": 14.319, "text": "demasiado tarde" },
+    { "start": 14.988, "end": 16.218, "text": "Cinco disparos" },
+    { "start": 16.887, "end": 17.512, "text": "Y el chico" },
+    { "start": 17.524, "end": 18.429, "text": "sigue en pie" }
+  ]
+}
